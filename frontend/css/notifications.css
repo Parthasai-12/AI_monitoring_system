@@ -1,0 +1,117 @@
+/* ── Notifications Page ───────────────────────────── */
+
+.notif-empty {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 30px;
+    justify-content: center;
+}
+
+/* Alert entries */
+.alert-entry {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px;
+    border-radius: var(--radius-sm);
+    background: var(--bg-recessed);
+    border: 1px solid var(--border);
+    margin-bottom: 8px;
+}
+
+.alert-entry.warning {
+    border-left: 3px solid var(--amber);
+}
+
+.alert-entry.danger {
+    border-left: 3px solid var(--danger);
+    background: rgba(255, 51, 51, 0.03);
+}
+
+.alert-entry .ae-ts {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--text-dim);
+}
+
+.alert-entry .ae-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.alert-entry .ae-name {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--text);
+}
+
+.alert-entry .ae-detail {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--text-secondary);
+}
+
+/* Contact Cards */
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: var(--bg-recessed);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-inset);
+    margin-bottom: 8px;
+}
+
+.contact-card .cc-info {
+    flex: 1;
+}
+
+.contact-card .cc-name {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.contact-card .cc-role {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--text-dim);
+    margin-top: 2px;
+}
+
+.contact-card .cc-email {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--text-secondary);
+    margin-top: 2px;
+}
+
+.contact-card .cc-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+/* Add Contact Form */
+.add-contact-form {
+    padding: 16px;
+    background: var(--bg-recessed);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+}
+
+.form-row .skeuo-input,
+.form-row .skeuo-select {
+    flex: 1;
+}
